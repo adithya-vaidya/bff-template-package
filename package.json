@@ -1,0 +1,59 @@
+{
+  "name": "@apphelix/bff-core",
+  "version": "1.0.0",
+  "description": "Production-ready Backend-for-Frontend (BFF) library with JWT auth, AppSync-like datasource routing, and Redis caching",
+  "license": "ISC",
+  "author": "Adithya Vaidya",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "src",
+    "index.js",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bff",
+    "backend-for-frontend",
+    "jwt",
+    "authentication",
+    "datasource",
+    "plugin",
+    "appsync",
+    "caching",
+    "redis",
+    "express"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/bff-core"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/bff-core/issues"
+  },
+  "homepage": "https://github.com/your-org/bff-core#readme",
+  "peerDependencies": {
+    "express": "^5.0.0 || ^4.18.0",
+    "cors": "^2.8.0",
+    "axios": "^1.0.0",
+    "joi": "^18.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "redis": "^4.0.0",
+    "dotenv": "^17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "redis": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
